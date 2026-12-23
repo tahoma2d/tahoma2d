@@ -68,6 +68,8 @@ MotionPathPanel::MotionPathPanel(QWidget* parent)
   pathScrollArea->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
   pathScrollArea->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
   pathScrollArea->setWidgetResizable(true);
+  // Keep a few paths visible before the whole panel starts scrolling
+  pathScrollArea->setMinimumHeight(80);
   QFrame* pathFrame = new QFrame(this);
   pathScrollArea->setWidget(pathFrame);
   pathScrollArea->setSizeAdjustPolicy(QAbstractScrollArea::AdjustToContents);
@@ -84,7 +86,7 @@ MotionPathPanel::MotionPathPanel(QWidget* parent)
 
   QScrollArea* scrollArea = new QScrollArea();
   scrollArea->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
-  scrollArea->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+  scrollArea->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
   scrollArea->setWidgetResizable(true);
   scrollArea->setWidget(m_mainControlsPage);
 
