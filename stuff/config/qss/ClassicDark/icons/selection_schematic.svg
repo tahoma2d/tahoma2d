@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#dcc2f6" /><stop offset="1" stop-color="#a586ca" /></linearGradient></defs><g transform="translate(0.7000000000000001,0.8999999999999999)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(0.606061,-0.261048,0.307553,0.714028,-15.5219,-4.92136)">
+        <path d="M26,22L32.6,35L27.5,32.936L27.5,39L24.5,39L24.5,32.936L19.4,35L26,22Z" style="fill:#101418;" />
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(0.606061,-0.261048,0.307553,0.714028,-15.5219,-4.92136)">
+        <path d="M26,22L32.6,35L27.5,32.936L27.5,39L24.5,39L24.5,32.936L19.4,35L26,22Z" style="fill:url(#cl);" />
+    </g>
+</g></g></g></svg>

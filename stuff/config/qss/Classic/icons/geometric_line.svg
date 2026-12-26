@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#72b4f5" /><stop offset="0.45" stop-color="#1c57a8" /><stop offset="1" stop-color="#1c57a8" /></linearGradient></defs><g transform="translate(0.7000000000000001,0.8999999999999999)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"><g transform="matrix(1,0,0,1,-10,-160)">
+        <g>
+            <g transform="matrix(1,0,0,1,0,150)">
+                </g>
+            <path d="M26,164L14,176" style="fill:none;stroke:#101418;stroke-width:2px;" />
+        </g>
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"><g transform="matrix(1,0,0,1,-10,-160)">
+        <g id="geometric_line">
+            <g transform="matrix(1,0,0,1,0,150)">
+                </g>
+            <path d="M26,164L14,176" style="fill:none;stroke:#12386d;stroke-width:2px;" />
+        </g>
+    </g>
+</g></g></g></svg>

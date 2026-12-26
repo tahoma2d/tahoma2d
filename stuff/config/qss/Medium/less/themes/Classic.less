@@ -1,0 +1,81 @@
+// out: ../../../Classic/Classic.qss
+
+// Classic: inherits from Light.less
+@import 'Light.less';
+
+// Classic palette
+@accent: #8c8c8c;
+@bg: #d6d6d6;
+@bg-darkish: #ffffff;
+@browser-itemview-bg-color: #d6d6d6;
+@browser-itemview-col-border-color: #8c8c8c;
+@browser-selected-item-bg-color: #bfe0e8;
+@button-bg-color-disabled: #ffffff;
+@cellHighlightTintColor: #bfe0e8;
+@checkbox-bg-color-checked-hover: #6b6b6b;
+@checkbox-bg-color-disabled: #d6d6d6;
+@checkbox-border-color: #8c8c8c;
+@checkbox-border-color-checked-hover: #6b6b6b;
+@combobox-dropdown-bg-color-disabled-editable: #ffffff;
+@dialogButtonFrame-bg-color: #ffffff;
+@dock-bg-color: #6b6b6b;
+@filebrowser-bg-color: #d6d6d6;
+@function-ColumnHeaderBorder-color: #6b6b6b;
+@hl-bg-color: #bfe0e8;
+@input-border-color: #8c8c8c;
+@input-selection-bg-color: #bfe0e8;
+@menu-bg-color: #d6d6d6;
+@menu-border-color: #8c8c8c;
+@menu-icon-checked-bg-color: #bfe0e8;
+@menu-icon-checked-border-color: #5f93a3;
+@menu-item-bg-color-selected: #bfe0e8;
+@palette-SelectedCellColor: #bfe0e8;
+@palette-SeparatorColor: #8c8c8c;
+@progressbar-border-color: #8c8c8c;
+@progressbar-chunk-border-color: #8c8c8c;
+@rooms-tab-bg-color: #cdd4d6;
+@rooms-tab-bg-color-hover: #ffffff;
+@rooms-tab-bg-color-selected: #bfe0e8;
+@rooms-tab-border-color-selected: #bfe0e8;
+@scrollbar-bg-color: #d6d6d6;
+@tab-bg-color: #cdd4d6;
+@tab-bg-color-hover: #ffffff;
+@tab-bg-color-selected: #d6d6d6;
+@tab-border-color-hover: #ffffff;
+@tab-border-color-selected: #d6d6d6;
+@tabbar-bg-color: #cdd4d6;
+@title-bg-color: #cdd4d6;
+@title-button-pressed-color: #5f93a3;
+@toolbutton-bg-color-checked: #bfe0e8;
+@toolbutton-bg-color-checked-hover: #d5ebf1;
+@toolbutton-border-color-checked: #5f93a3;
+@toolbutton-border-color-checked-hover: #5f93a3;
+@topbar-bg-color: #d6d6d6;
+@topbar-border-color: #8c8c8c;
+@tree-bg-color-alt: #cdd4d6;
+@viewer-ruler-ToolOptionValues-color: #6b6b6b;
+@viewer-ruler-bg-color: #d6d6d6;
+@xsheet-EmptyColumnHead-color: #d6d6d6;
+@xsheet-FoldedColumnBG-color: #8c8c8c;
+@xsheet-PlayRange-Color: #d6d6d6;
+@xsheet-empty-bg-color: #d6d6d6;
+
+/* --- Classic --- */
+TPanelTitleBar, #ScriptConsole TPanelTitleBar {
+  background-color: ~"qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #f6f9f9, stop:0.5 #cfdcdf, stop:1 #9db3b9)";
+  border: 1px solid #55666b;
+  color: #000000;
+  qproperty-TitleColor: #000000;
+  qproperty-ActiveTitleColor: #000000;
+}
+QMenuBar, #TopBar, #TopBar QFrame, #TopBarTabContainer, #TopBarTab { background-color: #d6d6d6; color: #000000; }
+#TopBar QMenuBar::item { color: #000000; }
+#TopBarTab::tab { background-color: #d6d6d6; color: #000000; border: 1px solid #d6d6d6; border-bottom: 3px solid #d6d6d6; }
+#TopBarTab::tab:selected { background-color: #d6d6d6; color: #000000; border-bottom: 3px solid #5f7f89; }
+#TopBarTab::tab:hover { border-bottom: 3px solid #cfdcdf; }
+#TopBarTab::tab, #TopBarTab::tab:selected { border-right: 1px solid #8c8c8c; }
+#TopBarTab::tab:first { border-left: 1px solid #8c8c8c; }
+#toolBar { qproperty-iconSize: 30px 30px; }
+#ToolBar QToolButton, #ToolBar QToolButton:checked { border: 0; background: transparent; padding: 0; margin: 1px; }
+TPanelTitleBarButton { qproperty-PressedColor: #8fd3e8; qproperty-FreezeColor: #8fd3e8; qproperty-PreviewColor: #8fd3e8; qproperty-OverColor: ~"rgba(191, 224, 232, 120)"; }
+SceneViewer { qproperty-BGColor: #ffffff; qproperty-PreviewBGColor: #ffffff; }

@@ -538,19 +538,23 @@ void PreferencesPopup::onStyleSheetTypeChanged() {
                                             currentStyle.contains("Neutral")) ||
       currentStyle.contains("imgs/black");
 
-  if (themeCondition) {
-    if (!isDarkTheme) {
-      m_pref->setValue(iconTheme, true);
-      DVGui::MsgBoxInPopup(DVGui::MsgType(INFORMATION),
-                           tr("Please restart to reload the icons."));
-    }
-  } else {
-    if (isDarkTheme) {
-      m_pref->setValue(iconTheme, false);
-      DVGui::MsgBoxInPopup(DVGui::MsgType(INFORMATION),
-                           tr("Please restart to reload the icons."));
-    }
-  }
+  bool needRestart = themeCondition != isDarkTheme;
+  if (needRestart) m_pref->setValue(iconTheme, themeCondition);
+
+  // Themes with their own icons also need a restart to load or unload them
+  auto hasIcons = [](const QString &theme) {
+    return TFileStatus(TEnv::getConfigDir() + "qss" + theme.toStdWString() +
+                       "icons")
+        .isDirectory();
+  };
+  QString theme  = m_pref->getStringValue(CurrentStyleSheetName);
+  QString loaded = qApp->property("iconsTheme").toString();
+  if (theme != loaded && (hasIcons(theme) || hasIcons(loaded)))
+    needRestart = true;
+
+  if (needRestart)
+    DVGui::MsgBoxInPopup(DVGui::MsgType(INFORMATION),
+                         tr("Please restart to reload the icons."));
 }
 
 //-----------------------------------------------------------------------------
