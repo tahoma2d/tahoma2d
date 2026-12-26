@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d838c"/><stop offset="0.5" stop-color="#5a5f67"/><stop offset="0.55" stop-color="#474b52"/><stop offset="1" stop-color="#5a5f67"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#aad2f9" /><stop offset="1" stop-color="#769aca" /></linearGradient></defs><g transform="translate(0.56,0.72)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-10,-350)">
+        <g transform="matrix(1,0,0,1,-40,-40)">
+            <g transform="matrix(0.110345,0,0,0.121212,33.7793,371.091)">
+                </g>
+            <g transform="matrix(1.125,0,0,1,46,387)">
+                <rect x="8" y="9" width="8" height="10" />
+            </g>
+            <g transform="matrix(1,0,0,1,47,387)">
+                <path d="M11.698,3L7.232,8.36C7.082,8.54 7,8.766 7,9L7,14L4,14L4,3L11.698,3Z" style="fill-opacity:0.5;" />
+            </g>
+            <g transform="matrix(1,0,0,1,47,387)">
+                <path d="M13,8L8.833,8L13,3L13,8Z" style="fill-opacity:0.5;" />
+            </g>
+        </g>
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-10,-350)">
+        <g id="fold_column" transform="matrix(1,0,0,1,-40,-40)">
+            <g id="bg" transform="matrix(0.110345,0,0,0.121212,33.7793,371.091)">
+                </g>
+            <g transform="matrix(1.125,0,0,1,46,387)">
+                <rect x="8" y="9" width="8" height="10" />
+            </g>
+            <g transform="matrix(1,0,0,1,47,387)">
+                <path d="M11.698,3L7.232,8.36C7.082,8.54 7,8.766 7,9L7,14L4,14L4,3L11.698,3Z" style="fill-opacity:0.5;" />
+            </g>
+            <g transform="matrix(1,0,0,1,47,387)">
+                <path d="M13,8L8.833,8L13,3L13,8Z" style="fill-opacity:0.5;" />
+            </g>
+        </g>
+    </g>
+</g></g></g></svg>

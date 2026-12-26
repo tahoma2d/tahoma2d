@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="svg2" x="0px" y="0px" viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" width="60.0" height="60.0"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0fafc"/><stop offset="0.5" stop-color="#bfe0e8"/><stop offset="0.55" stop-color="#94c5d2"/><stop offset="1" stop-color="#bfe0e8"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><rect x="1.5" y="1.5" width="57.0" height="57.0" rx="8.4" fill="url(#bt)" stroke="#4b7683" stroke-width="3.0"/><g transform="translate(2.999999999999999,2.999999999999999) scale(0.9)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="0.35" stop-color="#c69af0" /><stop offset="0.55" stop-color="#6a36a8" /><stop offset="1" stop-color="#c69af0" /></linearGradient></defs><g transform="translate(3.3,3.9000000000000004)" fill="#101418" fill-opacity="0.35" stroke-opacity="0.35"><g style="enable-background:new 0 0 60 60;"><style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#F2F2F2;}
+	.st2{fill:#8C8C8C;}
+	.st3{fill:#FFFFFF;}
+	.st4{fill:#A5A5A5;}
+	.st5{fill:#2B9396;}
+	.st6{fill:#79B2B3;}
+	.st7{fill:#4DA4A6;}
+	.st8{fill:#A7C4C5;}
+	.st9{fill:#DBEAEB;}
+	.st10{fill:#688586;}
+	.st11{fill:#007D80;}
+	.st12{fill:#207E80;}
+	.st13{fill:#607F80;}
+	.st14{fill:#407F80;}
+</style>
+<rect y="0" class="st0" width="60" height="60" />
+<g>
+	<rect x="1" y="8" class="st1" width="58" height="43" />
+	<path class="st2" d="M60,7v45H0V7H60z M1,8v43h58V8H1z" />
+</g>
+<path class="st2" d="M14,21V8h2v13h13V8h2v13h13V8h2v13h13v2H46v13h13v2H46v13h-2  V38H31v13h-2V38H16v13h-2V38H1v-2h13V23H1v-2H14z M31,36h13V23H31V36z M16,36h13V23H16V36z" />
+<rect x="3" y="10" class="st3" width="9" height="9" />
+<path class="st4" d="M13,20H2V9h11V20z M3,10v9h9v-9H3z" />
+<rect x="18" y="10" width="9" height="9" />
+<path class="st4" d="M28,20H17V9h11V20z M18,10v9h9v-9H18z" />
+<rect x="33" y="10" class="st5" width="9" height="9" />
+<path class="st4" d="M43,20H32V9h11V20z M33,10v9h9v-9H33z" />
+<rect x="48" y="10" class="st6" width="9" height="9" />
+<path class="st4" d="M58,20H47V9h11V20z M48,10v9h9v-9H48z" />
+<rect x="48" y="25" class="st7" width="9" height="9" />
+<path class="st4" d="M58,35H47V24h11V35z M48,25v9h9v-9H48z" />
+<rect x="33" y="25" class="st8" width="9" height="9" />
+<path class="st4" d="M43,35H32V24h11V35z M33,25v9h9v-9H33z" />
+<rect x="18" y="25" class="st9" width="9" height="9" />
+<path class="st4" d="M28,35H17V24h11V35z M18,25v9h9v-9H18z" />
+<rect x="3" y="25" class="st10" width="9" height="9" />
+<path class="st4" d="M13,35H2V24h11V35z M3,25v9h9v-9H3z" />
+<rect x="3" y="40" class="st11" width="9" height="9" />
+<path class="st4" d="M13,50H2V39h11V50z M3,40v9h9v-9H3z" />
+<rect x="18" y="40" class="st12" width="9" height="9" />
+<path class="st4" d="M28,50H17V39h11V50z M18,40v9h9v-9H18z" />
+<rect x="33" y="40" class="st13" width="9" height="9" />
+<path class="st4" d="M43,50H32V39h11V50z M33,40v9h9v-9H33z" />
+<rect x="48" y="40" class="st14" width="9" height="9" />
+<path class="st4" d="M58,50H47V39h11V50z M48,40v9h9v-9H48z" />
+</g></g><g fill="url(#cl)"><g style="enable-background:new 0 0 60 60;"><style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#F2F2F2;}
+	.st2{fill:#8C8C8C;}
+	.st3{fill:#FFFFFF;}
+	.st4{fill:#A5A5A5;}
+	.st5{fill:#2B9396;}
+	.st6{fill:#79B2B3;}
+	.st7{fill:#4DA4A6;}
+	.st8{fill:#A7C4C5;}
+	.st9{fill:#DBEAEB;}
+	.st10{fill:#688586;}
+	.st11{fill:#007D80;}
+	.st12{fill:#207E80;}
+	.st13{fill:#607F80;}
+	.st14{fill:#407F80;}
+</style>
+<rect id="rect4" y="0" class="st0" width="60" height="60" />
+<g id="g6">
+	<rect id="rect8" x="1" y="8" class="st1" width="58" height="43" />
+	<path id="path10" class="st2" d="M60,7v45H0V7H60z M1,8v43h58V8H1z" />
+</g>
+<path id="path12_1_" class="st2" d="M14,21V8h2v13h13V8h2v13h13V8h2v13h13v2H46v13h13v2H46v13h-2  V38H31v13h-2V38H16v13h-2V38H1v-2h13V23H1v-2H14z M31,36h13V23H31V36z M16,36h13V23H16V36z" />
+<rect id="rect16" x="3" y="10" class="st3" width="9" height="9" />
+<path id="path18" class="st4" d="M13,20H2V9h11V20z M3,10v9h9v-9H3z" />
+<rect id="rect20" x="18" y="10" width="9" height="9" />
+<path id="path22" class="st4" d="M28,20H17V9h11V20z M18,10v9h9v-9H18z" />
+<rect id="rect24" x="33" y="10" class="st5" width="9" height="9" />
+<path id="path26" class="st4" d="M43,20H32V9h11V20z M33,10v9h9v-9H33z" />
+<rect id="rect28" x="48" y="10" class="st6" width="9" height="9" />
+<path id="path30" class="st4" d="M58,20H47V9h11V20z M48,10v9h9v-9H48z" />
+<rect id="rect32" x="48" y="25" class="st7" width="9" height="9" />
+<path id="path34" class="st4" d="M58,35H47V24h11V35z M48,25v9h9v-9H48z" />
+<rect id="rect36" x="33" y="25" class="st8" width="9" height="9" />
+<path id="path38" class="st4" d="M43,35H32V24h11V35z M33,25v9h9v-9H33z" />
+<rect id="rect40" x="18" y="25" class="st9" width="9" height="9" />
+<path id="path42" class="st4" d="M28,35H17V24h11V35z M18,25v9h9v-9H18z" />
+<rect id="rect44" x="3" y="25" class="st10" width="9" height="9" />
+<path id="path46" class="st4" d="M13,35H2V24h11V35z M3,25v9h9v-9H3z" />
+<rect id="rect48" x="3" y="40" class="st11" width="9" height="9" />
+<path id="path50" class="st4" d="M13,50H2V39h11V50z M3,40v9h9v-9H3z" />
+<rect id="rect52" x="18" y="40" class="st12" width="9" height="9" />
+<path id="path54" class="st4" d="M28,50H17V39h11V50z M18,40v9h9v-9H18z" />
+<rect id="rect56" x="33" y="40" class="st13" width="9" height="9" />
+<path id="path58" class="st4" d="M43,50H32V39h11V50z M33,40v9h9v-9H33z" />
+<rect id="rect60" x="48" y="40" class="st14" width="9" height="9" />
+<path id="path62" class="st4" d="M58,50H47V39h11V50z M48,40v9h9v-9H48z" />
+</g></g></g></svg>

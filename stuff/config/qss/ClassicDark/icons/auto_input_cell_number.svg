@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d838c"/><stop offset="0.5" stop-color="#5a5f67"/><stop offset="0.55" stop-color="#474b52"/><stop offset="1" stop-color="#5a5f67"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#aad2f9" /><stop offset="1" stop-color="#769aca" /></linearGradient></defs><g transform="translate(0.56,0.72)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-190,-30)">
+        <g transform="matrix(1,0,0,1,80,20)">
+            <g transform="matrix(0.110345,0,0,0.121212,93.7793,-8.90909)">
+                </g>
+            <g transform="matrix(10.5658,0,0,11.176,114.216,23)">
+                <path d="M0.074,-0L0.074,-0.716L0.216,-0.716L0.5,-0.238L0.5,-0.716L0.642,-0.716L0.642,-0L0.5,0L0.216,-0.467L0.216,0L0.074,-0Z" style="fill-rule:nonzero;" />
+            </g>
+            <g transform="matrix(1,0,0,1,-80,-20)">
+                <path d="M197,32.071L197,31L196.5,31C196.224,31 196,30.776 196,30.5C196,30.224 196.224,30 196.5,30L199.5,30C199.776,30 200,30.224 200,30.5C200,30.776 199.776,31 199.5,31L199,31L199,32.071C200.173,32.239 201.252,32.698 202.162,33.373L203.318,32.217C203.553,31.983 203.933,31.983 204.167,32.217L204.733,32.783C204.967,33.017 204.967,33.397 204.733,33.631L203.584,34.78C204.472,35.953 205,37.416 205,39C205,42.863 201.863,46 198,46C194.137,46 191,42.863 191,39C191,35.476 193.609,32.557 197,32.071ZM198,33C201.311,33 204,35.689 204,39C204,42.311 201.311,45 198,45C194.689,45 192,42.311 192,39C192,35.689 194.689,33 198,33Z" />
+            </g>
+        </g>
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-190,-30)">
+        <g id="auto_input_cell_number" transform="matrix(1,0,0,1,80,20)">
+            <g id="bg" transform="matrix(0.110345,0,0,0.121212,93.7793,-8.90909)">
+                </g>
+            <g transform="matrix(10.5658,0,0,11.176,114.216,23)">
+                <path d="M0.074,-0L0.074,-0.716L0.216,-0.716L0.5,-0.238L0.5,-0.716L0.642,-0.716L0.642,-0L0.5,0L0.216,-0.467L0.216,0L0.074,-0Z" style="fill-rule:nonzero;" />
+            </g>
+            <g transform="matrix(1,0,0,1,-80,-20)">
+                <path d="M197,32.071L197,31L196.5,31C196.224,31 196,30.776 196,30.5C196,30.224 196.224,30 196.5,30L199.5,30C199.776,30 200,30.224 200,30.5C200,30.776 199.776,31 199.5,31L199,31L199,32.071C200.173,32.239 201.252,32.698 202.162,33.373L203.318,32.217C203.553,31.983 203.933,31.983 204.167,32.217L204.733,32.783C204.967,33.017 204.967,33.397 204.733,33.631L203.584,34.78C204.472,35.953 205,37.416 205,39C205,42.863 201.863,46 198,46C194.137,46 191,42.863 191,39C191,35.476 193.609,32.557 197,32.071ZM198,33C201.311,33 204,35.689 204,39C204,42.311 201.311,45 198,45C194.689,45 192,42.311 192,39C192,35.689 194.689,33 198,33Z" />
+            </g>
+        </g>
+    </g>
+</g></g></g></svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18px" height="18px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0fafc"/><stop offset="0.5" stop-color="#bfe0e8"/><stop offset="0.55" stop-color="#94c5d2"/><stop offset="1" stop-color="#bfe0e8"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><rect x="0.45" y="0.45" width="17.1" height="17.1" rx="2.5200000000000005" fill="url(#bt)" stroke="#4b7683" stroke-width="0.9"/><g transform="translate(0.8999999999999998,0.8999999999999998) scale(0.9)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#72b4f5" /><stop offset="0.45" stop-color="#1c57a8" /><stop offset="1" stop-color="#1c57a8" /></linearGradient></defs><g transform="translate(0.6300000000000001,0.8099999999999999)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;"><g transform="matrix(1,0,0,1,0.5,0.5)">
+        </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M10.5,8.5C10.5,9.6 9.6,10.5 8.5,10.5C7.4,10.5 6.5,9.6 6.5,8.5C6.5,7.4 7.4,6.5 8.5,6.5C9.6,6.5 10.5,7.4 10.5,8.5Z" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:0.99px;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M4.4,12.6L8.7,8.3" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M13,13L8.4,8.4" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M8.5,8.4L8.5,3.4" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <rect x="2.5" y="12.5" width="2" height="2" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M13.6,14.5L11.5,14.5L13.4,12.5L15.5,12.5L13.6,14.5Z" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;" />
+    </g>
+    <g transform="matrix(1,0,0,1,0,1)">
+        <path d="M8.5,1.5C9.1,1.5 9.5,1.9 9.5,2.5C9.5,3.1 9.1,3.5 8.5,3.5C7.9,3.5 7.5,3.1 7.5,2.5C7.5,1.9 7.9,1.5 8.5,1.5Z" style="fill:none;fill-rule:nonzero;stroke:#101418;stroke-width:1px;" />
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;"><g transform="matrix(1,0,0,1,0.5,0.5)">
+        </g>
+    <g id="path11_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M10.5,8.5C10.5,9.6 9.6,10.5 8.5,10.5C7.4,10.5 6.5,9.6 6.5,8.5C6.5,7.4 7.4,6.5 8.5,6.5C9.6,6.5 10.5,7.4 10.5,8.5Z" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:0.99px;" />
+    </g>
+    <g id="path13_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M4.4,12.6L8.7,8.3" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;" />
+    </g>
+    <g id="path15_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M13,13L8.4,8.4" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;" />
+    </g>
+    <g id="path17_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M8.5,8.4L8.5,3.4" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;" />
+    </g>
+    <g id="path19_1_" transform="matrix(1,0,0,1,0,1)">
+        <rect x="2.5" y="12.5" width="2" height="2" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;" />
+    </g>
+    <g id="path21_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M13.6,14.5L11.5,14.5L13.4,12.5L15.5,12.5L13.6,14.5Z" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;" />
+    </g>
+    <g id="path23_1_" transform="matrix(1,0,0,1,0,1)">
+        <path d="M8.5,1.5C9.1,1.5 9.5,1.9 9.5,2.5C9.5,3.1 9.1,3.5 8.5,3.5C7.9,3.5 7.5,3.1 7.5,2.5C7.5,1.9 7.9,1.5 8.5,1.5Z" style="fill:none;fill-rule:nonzero;stroke:#12386d;stroke-width:1px;" />
+    </g>
+</g></g></g></svg>
