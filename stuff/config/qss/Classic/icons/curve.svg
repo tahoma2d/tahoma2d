@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="svg2" x="0px" y="0px" viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" width="60.0" height="60.0"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e9e8e2"/><stop offset="0.55" stop-color="#c9c8c0"/><stop offset="1" stop-color="#e9e8e2"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="0.35" stop-color="#72b4f5" /><stop offset="0.55" stop-color="#1c57a8" /><stop offset="1" stop-color="#72b4f5" /></linearGradient></defs><g transform="translate(3.3,3.9000000000000004)" fill="#101418" fill-opacity="0.35" stroke-opacity="0.35"><g style="enable-background:new 0 0 60 60;"><style type="text/css">
+	.st0{fill:#EBEBEB;}
+	.st1{fill:#404040;}
+	.st2{fill:#FFFFFF;}
+	.st3{fill:none;stroke:#0000FF;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;}
+</style>
+<g>
+	<rect y="0" class="st0" width="60" height="60" />
+	<path class="st1" d="M60,60H0V0h60V60z M1,1v58h58V1H1z" />
+</g>
+<path class="st2" d="M1,7h6V1h1v6h10V1h1v6h10V1h1v6h10V1h1v6h10V1h1v6h7v1h-7v10h7v1  h-7v10h7v1h-7v10h7v1h-7v10h7v1h-7v7h-1v-7H41v7h-1v-7H30v7h-1v-7H19v7h-1v-7H8v7H7v-7H1v-1h6V41H1v-1h6V30H1v-1h6V19H1v-1h6V8H1V7z   M8,41v10h10V41H8z M19,41v10h10V41H19z M30,41v10h10V41H30z M41,41v10h10V41H41z M8,30v10h10V30H8z M19,30v10h10V30H19z M30,30v10  h10V30H30z M41,30v10h10V30H41z M8,19v10h10V19H8z M19,19v10h10V19H19z M30,19v10h10V19H30z M41,19v10h10V19H41z M8,8v10h10V8H8z   M19,8v10h10V8H19z M30,8v10h10V8H30z M41,8v10h10V8H41z" />
+<path class="st3" d="M5.5,45c0,0,11.6,1.1,18-6.5s17.6-20.2,20.5-22  c2.9-1.8,6.6-2.6,12-2.5" />
+</g></g><g fill="url(#cl)"><g style="enable-background:new 0 0 60 60;"><style type="text/css">
+	.st0{fill:#EBEBEB;}
+	.st1{fill:#404040;}
+	.st2{fill:#FFFFFF;}
+	.st3{fill:none;stroke:#0000FF;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;}
+</style>
+<g id="g4">
+	<rect id="rect6" y="0" class="st0" width="60" height="60" />
+	<path id="path8" class="st1" d="M60,60H0V0h60V60z M1,1v58h58V1H1z" />
+</g>
+<path id="path10" class="st2" d="M1,7h6V1h1v6h10V1h1v6h10V1h1v6h10V1h1v6h10V1h1v6h7v1h-7v10h7v1  h-7v10h7v1h-7v10h7v1h-7v10h7v1h-7v7h-1v-7H41v7h-1v-7H30v7h-1v-7H19v7h-1v-7H8v7H7v-7H1v-1h6V41H1v-1h6V30H1v-1h6V19H1v-1h6V8H1V7z   M8,41v10h10V41H8z M19,41v10h10V41H19z M30,41v10h10V41H30z M41,41v10h10V41H41z M8,30v10h10V30H8z M19,30v10h10V30H19z M30,30v10  h10V30H30z M41,30v10h10V30H41z M8,19v10h10V19H8z M19,19v10h10V19H19z M30,19v10h10V19H30z M41,19v10h10V19H41z M8,8v10h10V8H8z   M19,8v10h10V8H19z M30,8v10h10V8H30z M41,8v10h10V8H41z" />
+<path id="path12" class="st3" d="M5.5,45c0,0,11.6,1.1,18-6.5s17.6-20.2,20.5-22  c2.9-1.8,6.6-2.6,12-2.5" />
+</g></g></g></svg>

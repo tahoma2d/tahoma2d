@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e9e8e2"/><stop offset="0.55" stop-color="#c9c8c0"/><stop offset="1" stop-color="#e9e8e2"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#72b4f5" /><stop offset="0.45" stop-color="#1c57a8" /><stop offset="1" stop-color="#1c57a8" /></linearGradient></defs><g transform="translate(0.56,0.72)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-10,-450)">
+        <g transform="matrix(1,0,0,1,-242,329)">
+            <g transform="matrix(0.110345,0,0,0.121212,235.779,102.091)">
+                </g>
+            <g transform="matrix(1.25,0,0,1,250.75,118)">
+                <path d="M9,10.5C9,10.224 8.821,10 8.6,10L5.4,10C5.179,10 5,10.224 5,10.5C5,10.776 5.179,11 5.4,11L8.6,11C8.821,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(0.75,0,0,1,248.25,118)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(0.75,0,0,1,260.25,118)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-2.29621e-16,1.25,-1,-1.83697e-16,270,119.75)">
+                <path d="M9,10.5C9,10.224 8.821,10 8.6,10L5.4,10C5.179,10 5,10.224 5,10.5C5,10.776 5.179,11 5.4,11L8.6,11C8.821,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-1.49215e-16,0.75,-1,-1.74543e-16,270,117.25)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-1.49215e-16,0.75,-1,-1.74543e-16,270,129.25)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(1,0,0,1,250,118)">
+                <path d="M9.5,5C6.464,5 4,7.464 4,10.5C4,13.536 6.464,16 9.5,16C12.536,16 15,13.536 15,10.5C15,7.464 12.536,5 9.5,5ZM9.5,6C11.984,6 14,8.016 14,10.5C14,12.984 11.984,15 9.5,15C7.016,15 5,12.984 5,10.5C5,8.016 7.016,6 9.5,6Z" />
+            </g>
+        </g>
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-10,-450)">
+        <g id="focus" transform="matrix(1,0,0,1,-242,329)">
+            <g id="bg" transform="matrix(0.110345,0,0,0.121212,235.779,102.091)">
+                </g>
+            <g transform="matrix(1.25,0,0,1,250.75,118)">
+                <path d="M9,10.5C9,10.224 8.821,10 8.6,10L5.4,10C5.179,10 5,10.224 5,10.5C5,10.776 5.179,11 5.4,11L8.6,11C8.821,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(0.75,0,0,1,248.25,118)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(0.75,0,0,1,260.25,118)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-2.29621e-16,1.25,-1,-1.83697e-16,270,119.75)">
+                <path d="M9,10.5C9,10.224 8.821,10 8.6,10L5.4,10C5.179,10 5,10.224 5,10.5C5,10.776 5.179,11 5.4,11L8.6,11C8.821,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-1.49215e-16,0.75,-1,-1.74543e-16,270,117.25)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(-1.49215e-16,0.75,-1,-1.74543e-16,270,129.25)">
+                <path d="M9,10.5C9,10.224 8.701,10 8.333,10L5.667,10C5.299,10 5,10.224 5,10.5C5,10.776 5.299,11 5.667,11L8.333,11C8.701,11 9,10.776 9,10.5Z" />
+            </g>
+            <g transform="matrix(1,0,0,1,250,118)">
+                <path d="M9.5,5C6.464,5 4,7.464 4,10.5C4,13.536 6.464,16 9.5,16C12.536,16 15,13.536 15,10.5C15,7.464 12.536,5 9.5,5ZM9.5,6C11.984,6 14,8.016 14,10.5C14,12.984 11.984,15 9.5,15C7.016,15 5,12.984 5,10.5C5,8.016 7.016,6 9.5,6Z" />
+            </g>
+        </g>
+    </g>
+</g></g></g></svg>

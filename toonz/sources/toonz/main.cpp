@@ -5,6 +5,8 @@
 #include "mainwindow.h"
 #include "flipbook.h"
 #include "tapp.h"
+#include <QCheckBox>
+#include "menubarcommandids.h"
 #include "iocommand.h"
 #include "previewfxmanager.h"
 #include "cleanupsettingspopup.h"
@@ -154,6 +156,8 @@ DV_IMPORT_API void initColorFx();
     la stuffDir, controlla se la directory di outputs esiste (e provvede a
     crearla in caso contrario) verifica inoltre che stuffDir esista.
 */
+TEnv::IntVar ThemeTableApplied("ThemeTableApplied", 0);
+
 static void initToonzEnv(QHash<QString, QString> &argPathValues) {
   StudioPalette::enable(true);
   TEnv::setRootVarName(rootVarName);
@@ -762,6 +766,38 @@ int main(int argc, char *argv[]) {
 
   // Carico lo styleSheet
   QString currentStyle = Preferences::instance()->getCurrentStyleSheet();
+
+  // A theme may ship its own icons in <config>/qss/<theme name>/icons
+  TFilePath themeIcons =
+      TEnv::getConfigDir() + "qss" +
+      Preferences::instance()->getStringValue(CurrentStyleSheetName)
+          .toStdWString() +
+      "icons";
+  if (TFileStatus(themeIcons).isDirectory())
+    ThemeManager::getInstance().buildIconPathsMap(themeIcons.getQString(), true);
+
+  // A theme may ask for the animation table to be shown: if it has a
+  // "show-table" file, View > Table is turned on the first time it is used
+  TFilePath showTable =
+      TEnv::getConfigDir() + "qss" +
+      Preferences::instance()->getStringValue(CurrentStyleSheetName)
+          .toStdWString() +
+      "show-table";
+  if (!TFileStatus(showTable).doesExist())
+    ThemeTableApplied = 0;
+  else if (!ThemeTableApplied) {
+    QAction *table = CommandManager::instance()->getAction(MI_ViewTable);
+    if (!table->isChecked()) table->trigger();
+    // and the rooms start unlocked
+    for (QWidget *widget : QApplication::allWidgets()) {
+      QCheckBox *lock = qobject_cast<QCheckBox *>(widget);
+      if (lock && lock->parentWidget() &&
+          lock->parentWidget()->objectName() == "TopBarTabContainer")
+        lock->setChecked(false);
+    }
+    ThemeTableApplied = 1;
+  }
+
   a.setStyleSheet(currentStyle);
 
   // Perspective grid tool - custom grid

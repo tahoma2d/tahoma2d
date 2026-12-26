@@ -953,7 +953,7 @@ ThemeManager &ThemeManager::getInstance() {
 //-----------------------------------------------------------------------------
 
 // Populate a QMap with icon filepaths and assign their basename as the key
-void ThemeManager::buildIconPathsMap(const QString &path) {
+void ThemeManager::buildIconPathsMap(const QString &path, bool overwrite) {
   QDir dir(path);
   if (!dir.exists(path)) {
     qDebug() << "Resource path does not exist:" << path;
@@ -971,7 +971,7 @@ void ThemeManager::buildIconPathsMap(const QString &path) {
     const QString iconPath = it.fileInfo().filePath();
     const QString iconName = it.fileInfo().baseName();
 
-    if (!impl->m_iconPaths.contains(iconName)) {
+    if (overwrite || !impl->m_iconPaths.contains(iconName)) {
       impl->m_iconPaths.insert(iconName, iconPath);
     } else {
       qDebug() << "Icon with file name already exists in iconPaths, ensure "

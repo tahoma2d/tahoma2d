@@ -282,7 +282,7 @@ class DVAPI ThemeManager {  // singleton
 public:
   static ThemeManager &getInstance();
 
-  void buildIconPathsMap(const QString &path);
+  void buildIconPathsMap(const QString &path, bool overwrite = false);
   bool hasIcon(const QString &iconName) const;
   QString getIconPath(const QString &iconName) const;
 

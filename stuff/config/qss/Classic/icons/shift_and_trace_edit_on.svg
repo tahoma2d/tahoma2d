@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="&#12524;&#12452;&#12516;&#12540;_1" x="0px" y="0px" width="24px" height="24px" viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0fafc"/><stop offset="0.5" stop-color="#bfe0e8"/><stop offset="0.55" stop-color="#94c5d2"/><stop offset="1" stop-color="#bfe0e8"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><rect x="0.6000000000000001" y="0.6000000000000001" width="22.8" height="22.8" rx="3.3600000000000003" fill="url(#bt)" stroke="#4b7683" stroke-width="1.2000000000000002"/><g transform="translate(1.1999999999999997,1.1999999999999997) scale(0.9)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="0.35" stop-color="#72b4f5" /><stop offset="0.55" stop-color="#1c57a8" /><stop offset="1" stop-color="#72b4f5" /></linearGradient></defs><g transform="translate(1.32,1.56)" fill="#101418" fill-opacity="0.35" stroke-opacity="0.35"><g style="enable-background:new 0 0 24 24;"><style type="text/css">
+	.st0{fill:#FFFFFF;stroke:#000000;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#000000;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-linecap:round;stroke-miterlimit:10;}
+	.st4{fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st5{fill:#FFFFFF;}
+	.st6{display:none;}
+	.st7{display:inline;fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st8{display:inline;fill:#FFFFFF;}
+</style>
+<path class="st0" d="M12.5,7c0-3-2.5-5.5-5.5-5.5S1.5,4,1.5,7c0,3.5,3.6,4.5,3.6,7.5c0,1.5,0.9,2,1.9,2c1.1,0,1.9-0.5,1.9-2  C8.9,11.5,12.5,10.5,12.5,7z" />
+<g>
+	<line class="st1" x1="4.5" y1="13.5" x2="9.5" y2="13.5" />
+	<line class="st2" x1="4.5" y1="13.5" x2="9.5" y2="13.5" />
+</g>
+<rect x="5.5" y="7.5" class="st3" width="3" height="5" />
+<line class="st1" x1="15.5" y1="10.5" x2="15.5" y2="20.5" />
+<line class="st1" x1="10.5" y1="15.5" x2="19.5" y2="15.5" />
+<polygon class="st4" points="17.5,20 13.5,20 15.5,22.5 " />
+<polygon class="st4" points="19.8,13.5 19.8,17.5 22.3,15.5 " />
+<polygon class="st4" points="13.5,11 17.5,11 15.5,8.5 " />
+<polygon class="st4" points="11,17.5 11,13.5 8.5,15.5 " />
+<polygon class="st5" points="19.8,13.5 19.8,17.5 22.3,15.5 " />
+<polygon class="st5" points="13.5,11 17.5,11 15.5,8.5 " />
+<polygon class="st5" points="11,17.5 11,13.5 8.5,15.5 " />
+<polygon class="st5" points="17.5,20 13.5,20 15.5,22.5 " />
+<line class="st2" x1="15.5" y1="10.5" x2="15.5" y2="20.5" />
+<line class="st2" x1="10.5" y1="15.5" x2="20.5" y2="15.5" />
+<g class="st6">
+	<polygon class="st7" points="13.7,9 16.1,9 15.5,12.6  " />
+	<polygon class="st8" points="13.7,9 16.1,9 15.5,12.6  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="17.3,22 14.9,22 15.5,18.5  " />
+	<polygon class="st8" points="17.3,22 14.9,22 15.5,18.5  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="20.2,10.7 21.4,12.8 18.1,14  " />
+	<polygon class="st8" points="20.2,10.7 21.4,12.8 18.1,14  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="10.8,20.3 9.6,18.2 13,17  " />
+	<polygon class="st8" points="10.8,20.3 9.6,18.2 13,17  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="9,13.8 10.2,11.8 13,14  " />
+	<polygon class="st8" points="9,13.8 10.2,11.8 13,14  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="22,17.2 20.8,19.3 18.1,17  " />
+	<polygon class="st8" points="22,17.2 20.8,19.3 18.1,17  " />
+</g>
+</g></g><g fill="url(#cl)"><g style="enable-background:new 0 0 24 24;"><style type="text/css">
+	.st0{fill:#FFFFFF;stroke:#000000;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#000000;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-linecap:round;stroke-miterlimit:10;}
+	.st4{fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st5{fill:#FFFFFF;}
+	.st6{display:none;}
+	.st7{display:inline;fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st8{display:inline;fill:#FFFFFF;}
+</style>
+<path class="st0" d="M12.5,7c0-3-2.5-5.5-5.5-5.5S1.5,4,1.5,7c0,3.5,3.6,4.5,3.6,7.5c0,1.5,0.9,2,1.9,2c1.1,0,1.9-0.5,1.9-2  C8.9,11.5,12.5,10.5,12.5,7z" />
+<g>
+	<line class="st1" x1="4.5" y1="13.5" x2="9.5" y2="13.5" />
+	<line class="st2" x1="4.5" y1="13.5" x2="9.5" y2="13.5" />
+</g>
+<rect x="5.5" y="7.5" class="st3" width="3" height="5" />
+<line class="st1" x1="15.5" y1="10.5" x2="15.5" y2="20.5" />
+<line class="st1" x1="10.5" y1="15.5" x2="19.5" y2="15.5" />
+<polygon class="st4" points="17.5,20 13.5,20 15.5,22.5 " />
+<polygon class="st4" points="19.8,13.5 19.8,17.5 22.3,15.5 " />
+<polygon class="st4" points="13.5,11 17.5,11 15.5,8.5 " />
+<polygon class="st4" points="11,17.5 11,13.5 8.5,15.5 " />
+<polygon class="st5" points="19.8,13.5 19.8,17.5 22.3,15.5 " />
+<polygon class="st5" points="13.5,11 17.5,11 15.5,8.5 " />
+<polygon class="st5" points="11,17.5 11,13.5 8.5,15.5 " />
+<polygon class="st5" points="17.5,20 13.5,20 15.5,22.5 " />
+<line class="st2" x1="15.5" y1="10.5" x2="15.5" y2="20.5" />
+<line class="st2" x1="10.5" y1="15.5" x2="20.5" y2="15.5" />
+<g class="st6">
+	<polygon class="st7" points="13.7,9 16.1,9 15.5,12.6  " />
+	<polygon class="st8" points="13.7,9 16.1,9 15.5,12.6  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="17.3,22 14.9,22 15.5,18.5  " />
+	<polygon class="st8" points="17.3,22 14.9,22 15.5,18.5  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="20.2,10.7 21.4,12.8 18.1,14  " />
+	<polygon class="st8" points="20.2,10.7 21.4,12.8 18.1,14  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="10.8,20.3 9.6,18.2 13,17  " />
+	<polygon class="st8" points="10.8,20.3 9.6,18.2 13,17  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="9,13.8 10.2,11.8 13,14  " />
+	<polygon class="st8" points="9,13.8 10.2,11.8 13,14  " />
+</g>
+<g class="st6">
+	<polygon class="st7" points="22,17.2 20.8,19.3 18.1,17  " />
+	<polygon class="st8" points="22,17.2 20.8,19.3 18.1,17  " />
+</g>
+</g></g></g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Livello_1" x="0px" y="0px" width="30px" height="30px" viewBox="0 0 30 30" enable-background="new 0 0 30 30"><defs><linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d838c"/><stop offset="0.5" stop-color="#5a5f67"/><stop offset="0.55" stop-color="#474b52"/><stop offset="1" stop-color="#5a5f67"/></linearGradient><linearGradient id="da" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#a9d4ff"/><stop offset="1" stop-color="#1f63bd"/></linearGradient><linearGradient id="dr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffab9c"/><stop offset="1" stop-color="#bd2a1d"/></linearGradient><linearGradient id="dv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#b6ee9c"/><stop offset="1" stop-color="#338a24"/></linearGradient><linearGradient id="dy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#fff0a0"/><stop offset="1" stop-color="#d98e06"/></linearGradient><linearGradient id="dg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#8892a3"/></linearGradient><linearGradient id="dm" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#eec493"/><stop offset="1" stop-color="#80501f"/></linearGradient><linearGradient id="dp" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d9b8fa"/><stop offset="1" stop-color="#6c38ac"/></linearGradient><linearGradient id="dk" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#8b93a5"/><stop offset="1" stop-color="#2b303c"/></linearGradient></defs><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="0.35" stop-color="#aad2f9" /><stop offset="0.55" stop-color="#769aca" /><stop offset="1" stop-color="#aad2f9" /></linearGradient></defs><g transform="translate(1.65,1.9500000000000002)" fill="#101418" fill-opacity="0.35" stroke-opacity="0.35"><g><g>
+	<polyline fill="#101418" stroke="#101418" points="12.561,16.402 24.025,17.783 13.941,12.05  " />
+	<polyline fill="#101418" stroke="#101418" points="7.418,7.773 12.99,14.288 11.519,5.728  " />
+	<polyline fill="#101418" stroke="#101418" points="10.668,13.707 9.413,24.05 15.051,15.043  " />
+	<circle fill="#101418" stroke="#101418" cx="12.907" cy="14.103" r="2.304" />
+	<circle fill="#101418" stroke="#101418" cx="9.395" cy="6.664" r="2.304" />
+	<circle fill="#101418" stroke="#101418" cx="9.599" cy="23.406" r="2.304" />
+	<circle fill="#101418" stroke="#101418" cx="23.829" cy="17.689" r="2.304" />
+</g>
+</g></g><g fill="url(#cl)"><g><g>
+	<polyline fill="#87A8BD" stroke="#4c6483" points="12.561,16.402 24.025,17.783 13.941,12.05  " />
+	<polyline fill="#87A8BD" stroke="#4c6483" points="7.418,7.773 12.99,14.288 11.519,5.728  " />
+	<polyline fill="#87A8BD" stroke="#4c6483" points="10.668,13.707 9.413,24.05 15.051,15.043  " />
+	<circle fill="#FFBD14" stroke="#4c6483" cx="12.907" cy="14.103" r="2.304" />
+	<circle fill="#FFBD14" stroke="#4c6483" cx="9.395" cy="6.664" r="2.304" />
+	<circle fill="#FFBD14" stroke="#4c6483" cx="9.599" cy="23.406" r="2.304" />
+	<circle fill="#FFBD14" stroke="#4c6483" cx="23.829" cy="17.689" r="2.304" />
+</g>
+</g></g></g></svg>
