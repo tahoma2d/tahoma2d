@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="svg2" x="0px" y="0px" viewBox="0 0 17 17" style="enable-background:new 0 0 17 17;" width="17.0" height="17.0"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#dcc2f6" /><stop offset="1" stop-color="#a586ca" /></linearGradient></defs><g transform="translate(0.5950000000000001,0.765)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="enable-background:new 0 0 17 17;"><style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:none;stroke:#404040;stroke-width:2;stroke-linecap:square;stroke-miterlimit:1.4142;}
+	.st2{fill:#EBEBEB;}
+	.st3{fill:#404040;}
+	.st4{fill:none;stroke:#404040;stroke-linecap:square;stroke-miterlimit:1;stroke-dasharray:0,2,0,0;stroke-dashoffset:1;}
+</style>
+<rect x="-2" y="0" class="st0" width="21" height="17" />
+<g>
+	<rect x="1" y="3" class="st1" width="15" height="10" />
+	<rect x="1" y="3" class="st2" width="15" height="10" />
+	<g>
+		<path class="st3" d="M12,5L8.5,9L5,5H12z" />
+	</g>
+	<path class="st4" d="M1.5,10.5h14" />
+</g>
+</g></g><g fill="url(#cl)"><g style="enable-background:new 0 0 17 17;"><style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:none;stroke:#404040;stroke-width:2;stroke-linecap:square;stroke-miterlimit:1.4142;}
+	.st2{fill:#EBEBEB;}
+	.st3{fill:#404040;}
+	.st4{fill:none;stroke:#404040;stroke-linecap:square;stroke-miterlimit:1;stroke-dasharray:0,2,0,0;stroke-dashoffset:1;}
+</style>
+<rect id="rect4" x="-2" y="0" class="st0" width="21" height="17" />
+<g id="Layer1">
+	<rect id="rect7" x="1" y="3" class="st1" width="15" height="10" />
+	<rect id="rect9" x="1" y="3" class="st2" width="15" height="10" />
+	<g id="g11">
+		<path id="path13" class="st3" d="M12,5L8.5,9L5,5H12z" />
+	</g>
+	<path id="path15" class="st4" d="M1.5,10.5h14" />
+</g>
+</g></g></g></svg>

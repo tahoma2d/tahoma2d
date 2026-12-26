@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="svg2" x="0px" y="0px" viewBox="0 0 15 15" style="enable-background:new 0 0 15 15;" width="15.0" height="15.0"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffe59a" /><stop offset="1" stop-color="#d1ab66" /></linearGradient></defs><g transform="translate(0.525,0.6749999999999999)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="enable-background:new 0 0 15 15;"><style type="text/css">
+	.st0{fill:none;}
+</style>
+<rect y="0" class="st0" width="15" height="15" />
+<path d="M2,3h1V2h1V1h7v1h1v1h1v5h1v7H1V8h1V3z M10,3H5v1H4v4h7V4h-1V3z M5,14h5v-1H9  v-1H8v-1h2V9H5v2h2v1H6v1H5V14z" />
+</g></g><g fill="url(#cl)"><g style="enable-background:new 0 0 15 15;"><style type="text/css">
+	.st0{fill:none;}
+</style>
+<rect id="rect4" y="0" class="st0" width="15" height="15" />
+<path id="path6" d="M2,3h1V2h1V1h7v1h1v1h1v5h1v7H1V8h1V3z M10,3H5v1H4v4h7V4h-1V3z M5,14h5v-1H9  v-1H8v-1h2V9H5v2h2v1H6v1H5V14z" />
+</g></g></g></svg>

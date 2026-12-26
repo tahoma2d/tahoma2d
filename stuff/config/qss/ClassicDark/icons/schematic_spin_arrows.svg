@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Livello_1" x="0px" y="0px" width="11px" height="11px" viewBox="0 0 11 11" enable-background="new 0 0 11 11"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#dcc2f6" /><stop offset="1" stop-color="#a586ca" /></linearGradient></defs><g transform="translate(0.385,0.495)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g><switch>
+	<foreignObject requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/" x="0" y="0" width="1" height="1">
+		</foreignObject>
+	<g>
+		<rect fill="#101418" width="10" height="10" />
+		<g>
+			<polygon points="2.0,4.0 5.0,1.0 8.0,4.0    " />
+		</g>
+		<g>
+			<polygon points="2.0,6.0 5.0,9.0 8.0,6.0   " />
+		</g>
+	</g>
+</switch>
+</g></g><g fill="url(#cl)"><g><switch>
+	<foreignObject requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/" x="0" y="0" width="1" height="1">
+		</foreignObject>
+	<g>
+		<rect fill="#B4B4B4" width="10" height="10" />
+		<g>
+			<polygon points="2.0,4.0 5.0,1.0 8.0,4.0    " />
+		</g>
+		<g>
+			<polygon points="2.0,6.0 5.0,9.0 8.0,6.0   " />
+		</g>
+	</g>
+</switch>
+</g></g></g></svg>

@@ -17,6 +17,7 @@
 #include "tmsgcore.h"
 
 // Qt includes
+#include <QFile>
 #include <QDirIterator>
 #include <QPixmap>
 #include <QImage>
@@ -953,7 +954,7 @@ ThemeManager &ThemeManager::getInstance() {
 //-----------------------------------------------------------------------------
 
 // Populate a QMap with icon filepaths and assign their basename as the key
-void ThemeManager::buildIconPathsMap(const QString &path) {
+void ThemeManager::buildIconPathsMap(const QString &path, bool overwrite) {
   QDir dir(path);
   if (!dir.exists(path)) {
     qDebug() << "Resource path does not exist:" << path;
@@ -971,7 +972,7 @@ void ThemeManager::buildIconPathsMap(const QString &path) {
     const QString iconPath = it.fileInfo().filePath();
     const QString iconName = it.fileInfo().baseName();
 
-    if (!impl->m_iconPaths.contains(iconName)) {
+    if (overwrite || !impl->m_iconPaths.contains(iconName)) {
       impl->m_iconPaths.insert(iconName, iconPath);
     } else {
       qDebug() << "Icon with file name already exists in iconPaths, ensure "
@@ -979,6 +980,22 @@ void ThemeManager::buildIconPathsMap(const QString &path) {
                << "\nCurrently added:" << getIconPath(iconName)
                << "\nTried to add:" << iconPath;
     }
+  }
+
+  // "aliases.txt" lists icons that reuse another file, so that themes do not
+  // ship duplicates. Each line is: <icon name> <relative path of the file>
+  QFile aliases(dir.filePath("aliases.txt"));
+  if (!aliases.open(QIODevice::ReadOnly | QIODevice::Text)) return;
+
+  while (!aliases.atEnd()) {
+    const QStringList fields =
+        QString::fromUtf8(aliases.readLine()).simplified().split(' ');
+    if (fields.size() != 2) continue;
+
+    const QString iconPath = QDir::cleanPath(dir.filePath(fields[1]));
+    if (QFile::exists(iconPath) &&
+        (overwrite || !impl->m_iconPaths.contains(fields[0])))
+      impl->m_iconPaths.insert(fields[0], iconPath);
   }
 }
 

@@ -1,0 +1,48 @@
+// out: ../../../ClassicDark/ClassicDark.qss
+
+// ClassicDark: inherits from Dark.less
+@import 'Dark.less';
+
+// Classic palette
+@browser-selected-item-bg-color: #5f7f89;
+@button-bg-color-focus: #5f7f89;
+@cellHighlightTintColor: #5f7f89;
+@checkbox-bg-color-checked: #5f7f89;
+@checkbox-bg-color-checked-hover: #5f7f89;
+@checkbox-border-color-checked: #5f7f89;
+@hl-bg-color: #5f7f89;
+@input-border-color-focus: #5f7f89;
+@input-selection-bg-color: #5f7f89;
+@menu-icon-checked-bg-color: #5f7f89;
+@menu-icon-checked-border-color: #5f7f89;
+@menu-item-bg-color-selected: #5f7f89;
+@palette-CurrentCellColor: rgba(95, 127, 137, 0.5);
+@palette-SelectedCellColor: #5f7f89;
+@rooms-tab-bg-color-selected: #5f7f89;
+@rooms-tab-border-color-selected: #5f7f89;
+@title-button-pressed-color: #5f7f89;
+@toolbutton-bg-color-checked: #5f7f89;
+@toolbutton-bg-color-disabled: rgba(95, 127, 137, 0.4);
+@toolbutton-border-color-checked: #5f7f89;
+@toolbutton-border-color-disabled: rgba(95, 127, 137, 0.4);
+@xsheet-CurrentRowBG-color: rgba(95, 127, 137, 0.7);
+
+/* --- Classic --- */
+TPanelTitleBar, #ScriptConsole TPanelTitleBar {
+  background-color: ~"qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #80999f, stop:0.5 #556c73, stop:1 #35464b)";
+  border: 1px solid #141a1c;
+  color: #ffffff;
+  qproperty-TitleColor: #ffffff;
+  qproperty-ActiveTitleColor: #ffffff;
+}
+QMenuBar, #TopBar, #TopBar QFrame, #TopBarTabContainer, #TopBarTab { background-color: #303030; color: #e6e6e6; }
+#TopBar QMenuBar::item { color: #e6e6e6; }
+#TopBarTab::tab { background-color: #303030; color: #e6e6e6; border: 1px solid #303030; border-bottom: 3px solid #303030; }
+#TopBarTab::tab:selected { background-color: #303030; color: #e6e6e6; border-bottom: 3px solid #80999f; }
+#TopBarTab::tab:hover { border-bottom: 3px solid #556c73; }
+#TopBarTab::tab, #TopBarTab::tab:selected { border-right: 1px solid #6b6b6b; }
+#TopBarTab::tab:first { border-left: 1px solid #6b6b6b; }
+#toolBar { qproperty-iconSize: 30px 30px; }
+#ToolBar QToolButton, #ToolBar QToolButton:checked { border: 0; background: transparent; padding: 0; margin: 1px; }
+TPanelTitleBarButton { qproperty-PressedColor: #8fd3e8; qproperty-FreezeColor: #8fd3e8; qproperty-PreviewColor: #8fd3e8; qproperty-OverColor: ~"rgba(191, 224, 232, 120)"; }
+SceneViewer { qproperty-BGColor: #4a4a4a; qproperty-PreviewBGColor: #4a4a4a; }

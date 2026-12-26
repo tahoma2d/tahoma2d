@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 16 16" version="1.1" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="translate(0.0,0.0) scale(1)"><defs><linearGradient id="cl" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffb8ac" /><stop offset="1" stop-color="#d17d76" /></linearGradient></defs><g transform="translate(0.56,0.72)" fill="#101418" fill-opacity="0.18" stroke-opacity="0.18"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g>
+        <path d="M13,2l-0,11.292c0,0.286 -0.192,0.544 -0.485,0.653c-0.294,0.11 -0.632,0.049 -0.857,-0.153l-3.628,-2.792l-3.688,2.792c-0.225,0.202 -0.563,0.263 -0.857,0.153c-0.293,-0.109 -0.485,-0.367 -0.485,-0.653l-0,-11.292l10,0Zm-9,10.797l4.035,-3.055l3.965,3.052l0,-9.794l-8,0l-0,9.797Z" />
+    </g>
+</g></g><g fill="url(#cl)"><g style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g id="preset">
+        <path d="M13,2l-0,11.292c0,0.286 -0.192,0.544 -0.485,0.653c-0.294,0.11 -0.632,0.049 -0.857,-0.153l-3.628,-2.792l-3.688,2.792c-0.225,0.202 -0.563,0.263 -0.857,0.153c-0.293,-0.109 -0.485,-0.367 -0.485,-0.653l-0,-11.292l10,0Zm-9,10.797l4.035,-3.055l3.965,3.052l0,-9.794l-8,0l-0,9.797Z" />
+    </g>
+</g></g></g></svg>
