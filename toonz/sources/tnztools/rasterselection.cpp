@@ -32,12 +32,38 @@
 
 #include <QApplication>
 #include <QClipboard>
+#include <QUuid>
+
+#include <memory>
+#include <utility>
 
 #include "timage_io.h"
 #include "tropcm.h"
 
 //=============================================================================
 namespace {
+//-----------------------------------------------------------------------------
+
+// Native raster selections are QMimeData subclasses, not serialized raster
+// data. A clipboard manager or XWayland bridge can replace that subclass
+// with a plain QMimeData even when the clipboard contents have not changed.
+// Keep the last selection in this process and identify it by a clipboard
+// format so an unrelated copy never pastes stale artwork.
+constexpr const char *RasterSelectionIdMimeType =
+    "application/x-tahoma2d-raster-selection-id";
+std::unique_ptr<RasterImageData> lastRasterSelection;
+QByteArray lastRasterSelectionId;
+
+void setRasterSelectionClipboard(std::unique_ptr<RasterImageData> selection) {
+  RasterImageData *mimeData = selection->clone();
+  const QByteArray id       = QUuid::createUuid().toRfc4122();
+  mimeData->QMimeData::setData(RasterSelectionIdMimeType, id);
+
+  lastRasterSelection   = std::move(selection);
+  lastRasterSelectionId = id;
+  QApplication::clipboard()->setMimeData(mimeData);
+}
+
 //-----------------------------------------------------------------------------
 
 TRasterP getRaster(const TImageP image) {
@@ -1261,21 +1287,22 @@ void RasterSelection::copySelection() {
     ras = getImageFromSelection(m_currentImage, *this);
   else
     ras = m_floatingSelection;
+  if (!ras) return;
 
   double dpix, dpiy;
   std::vector<TRectD> rect;
   if (TToonzImageP ti = (TToonzImageP)(m_currentImage)) {
-    ToonzImageData *data = new ToonzImageData();
+    auto data = std::make_unique<ToonzImageData>();
     ti->getDpi(dpix, dpiy);
     data->setData(ras, ti->getPalette(), dpix, dpiy, ti->getSize(), rect,
                   m_strokes, m_originalStrokes, m_affine);
-    QApplication::clipboard()->setMimeData(cloneData(data));
+    setRasterSelectionClipboard(std::move(data));
   } else if (TRasterImageP ri = (TRasterImageP)(m_currentImage)) {
-    FullColorImageData *data = new FullColorImageData();
+    auto data = std::make_unique<FullColorImageData>();
     ri->getDpi(dpix, dpiy);
     data->setData(ras, ri->getPalette(), dpix, dpiy, ri->getRaster()->getSize(),
                   rect, m_strokes, m_originalStrokes, m_affine);
-    QApplication::clipboard()->setMimeData(cloneData(data));
+    setRasterSelectionClipboard(std::move(data));
   }
 }
 
@@ -1355,10 +1382,15 @@ void RasterSelection::pasteSelection() {
   m_fid          = tool->getCurrentFid();
 
   QClipboard *clipboard = QApplication::clipboard();
+  const QMimeData *mimeData = clipboard->mimeData();
   const RasterImageData *riData =
-      dynamic_cast<const RasterImageData *>(clipboard->mimeData());
+      dynamic_cast<const RasterImageData *>(mimeData);
+  if (!riData && mimeData && lastRasterSelection &&
+      !lastRasterSelectionId.isEmpty() &&
+      mimeData->data(RasterSelectionIdMimeType) == lastRasterSelectionId)
+    riData = lastRasterSelection.get();
   const StrokesData *stData =
-      dynamic_cast<const StrokesData *>(clipboard->mimeData());
+      dynamic_cast<const StrokesData *>(mimeData);
   QImage clipImage = clipboard->image();
   if (!riData && !stData && clipImage.height() == 0) {
     tool->removeTouchedImageIfNeeded(0);
