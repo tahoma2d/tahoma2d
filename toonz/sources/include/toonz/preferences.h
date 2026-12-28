@@ -325,6 +325,7 @@ public:
   double getDefLevelWidth() const { return getDoubleValue(DefLevelWidth); }
   double getDefLevelHeight() const { return getDoubleValue(DefLevelHeight); }
   double getDefLevelDpi() const { return getDoubleValue(DefLevelDpi); }
+  double getDefaultAutocloseTolerance() const { return getDoubleValue(DefaultAutocloseTolerance); }
   bool isAutoCreateEnabled() const { return getBoolValue(EnableAutocreation); }
   int getNumberingSystem() const { return getIntValue(NumberingSystem); }
   bool isAutoStretchEnabled() const { return getBoolValue(EnableAutoStretch); }

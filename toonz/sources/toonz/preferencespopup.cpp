@@ -1059,7 +1059,7 @@ QWidget* PreferencesPopup::createUI(PreferencesItemId id,
 
   case QMetaType::Double:     // create either MeasuredDoubleLineEdit or
                               // DoubleLineEdit
-    if (id == DefLevelDpi) {  // currently DoubleLineEdit is only used in the
+    if (id == DefLevelDpi || id == DefaultAutocloseTolerance) {  // currently DoubleLineEdit is only used in the
                               // dpi field
       DoubleLineEdit* field = new DoubleLineEdit(this, item.value.toDouble());
       field->setRange(item.min.toDouble(), item.max.toDouble());
@@ -1403,6 +1403,7 @@ QString PreferencesPopup::getUIString(PreferencesItemId id) {
       {DefLevelWidth, tr("Width:")},
       {DefLevelHeight, tr("Height:")},
       {DefLevelDpi, tr("DPI:")},
+      {DefaultAutocloseTolerance, tr("Default Vector Auto Close Gap:")},
       {EnableAutocreation, tr("Enable Autocreation")},
       {NumberingSystem, tr("Numbering System:")},
       {EnableAutoStretch, tr("Enable Auto-stretch Frame")},
@@ -2218,6 +2219,7 @@ QGridLayout* PreferencesPopup::createDrawingLayout() {
   insertDualUIs(DefLevelWidth, DefLevelHeight, lay);
   if (Preferences::instance()->isShowAdvancedOptionsEnabled())
     insertUI(DefLevelDpi, lay);
+  insertUI(DefaultAutocloseTolerance, lay);
   QGridLayout* creationLay = insertGroupBox(tr("Frame Creation Options"), lay);
   {
     insertUI(NumberingSystem, creationLay, getComboItemList(NumberingSystem));

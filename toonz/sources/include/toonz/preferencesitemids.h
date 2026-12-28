@@ -99,6 +99,7 @@ enum PreferencesItemId {
   DefLevelWidth,
   DefLevelHeight,
   DefLevelDpi,
+  DefaultAutocloseTolerance,
   // AutocreationType,// deprecated
   EnableAutocreation,
   NumberingSystem,

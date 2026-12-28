@@ -538,6 +538,7 @@ void Preferences::definePreferenceItems() {
          TCamera().getSize().ly, 0.1, std::numeric_limits<double>::max());
   define(DefLevelDpi, "DefLevelDpi", QMetaType::Double, TCamera().getDpi().x,
          0.1, std::numeric_limits<double>::max());
+  define(DefaultAutocloseTolerance, "DefaultAutocloseTolerance", QMetaType::Double, 1.15, 0.01, 10);
 
   define(EnableAutocreation, "EnableAutocreation", QMetaType::Bool, true);
   define(NumberingSystem, "NumberingSystem", QMetaType::Int, 0);  // Incremental

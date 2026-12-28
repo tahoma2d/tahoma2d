@@ -2138,9 +2138,12 @@ TImageP TXshSimpleLevel::createEmptyFrame() {
   TImageP result;
 
   switch (m_type) {
-  case PLI_XSHLEVEL:
-    result = new TVectorImage;
+  case PLI_XSHLEVEL: {
+    TVectorImageP vi = new TVectorImage();
+    vi->setAutocloseTolerance( Preferences::instance()->getDefaultAutocloseTolerance() );
+    result = vi;
     break;
+  }
 
   case MESH_XSHLEVEL:
     assert(false);  // Not implemented yet
