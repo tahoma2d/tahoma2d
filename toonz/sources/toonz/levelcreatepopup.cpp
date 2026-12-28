@@ -687,9 +687,11 @@ bool LevelCreatePopup::apply() {
 
   for (i = from; i <= to; i += inc) {
     TFrameId fid(i);
-    if (lType == PLI_XSHLEVEL)
-      sl->setFrame(fid, new TVectorImage());
-    else if (lType == TZP_XSHLEVEL) {
+    if (lType == PLI_XSHLEVEL) {
+      TVectorImageP vi = new TVectorImage();
+      vi->setAutocloseTolerance( Preferences::instance()->getDefaultAutocloseTolerance() );
+      sl->setFrame(fid, vi);
+    } else if (lType == TZP_XSHLEVEL) {
       TRasterCM32P raster(xres, yres);
       raster->fill(TPixelCM32());
       TToonzImageP ti(raster, TRect());
